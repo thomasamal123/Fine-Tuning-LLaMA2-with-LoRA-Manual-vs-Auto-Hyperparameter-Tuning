@@ -1,0 +1,55 @@
+
+
+--- Sample 1 ---
+Prompt: Define the term 'Hypertension' in a medical context.
+Response: Define the term 'Hypertension' in a medical context.
+Hypertension is elevated blood pressure (BP) in humans or other animals. It is defined as a mean arterial pressure of 140 mmHg or higher, or a systolic pressure of 90 mmHg or higher for more than one reading. Hypertension can damage organs and increase the risk of cardiovascular disease, but often has no symptoms. There are two types: systemic hypertension and pulmonary hypertension.
+Systemic hypertension is further divided into "essential" and "secondary". Essential hypertension is not caused by any underlying disease, whereas secondary hypertension is due to another condition. About 90% of cases are classified as essential. The rest are classified as secondary hypertension. Secondary hypertension may be caused by kidney disease, adrenal gland disorders, birth control pills, and certain
+
+
+--- Sample 2 ---
+Prompt: What are the common symptoms of diabetes?
+Response: What are the common symptoms of diabetes?
+
+Diabetes is a condition that affects how your body uses energy from food. Your pancreas, an organ in your abdomen, makes insulin, a hormone that helps glucose (a type of sugar) get into your cells where it can be used for energy. When you have diabetes, your body either doesn't make enough insulin or can't use insulin properly. As a result, glucose builds up in your bloodstream and can cause serious health problems if left untreated.
+There are three main types of diabetes: Type 1, Type 2 and gestational diabetes. All types of diabetes need to be treated to keep them under control.
+Type 1 diabetes occurs when there is not enough insulin to meet your body's needs. It often develops during childhood or adolescence but can also occur later in
+
+
+--- Sample 3 ---
+Prompt: Explain the function of kidneys in the human body.
+Response: Explain the function of kidneys in the human body.
+The kidney is a vital organ that performs many critical functions, including filtering waste and excess fluids from the blood, regulating electrolyte levels, producing hormones that help to control blood pressure, and stimulating the production of red blood cells. The kidneys are located on either side of the spine in the lower abdomen, just below the rib cage. Each kidney is about the size of a fist, but they filter over 100 liters of blood every day.
+
+The kidneys are responsible for removing waste products from the bloodstream. These waste products come from various sources: breakdown of nutrients, medications, and normal cellular activities. Examples of waste products include urea, creatinine, and bilirubin. If these waste products were not removed from the bloodstream, they could cause damage to other organs and lead to serious health problems.
+
+Regulation of electro
+
+
+--- Sample 4 ---
+Prompt: What is the normal range of hemoglobin in adults?
+Response: What is the normal range of hemoglobin in adults?
+Hemoglobin (Hb or Hgb) is a protein in red blood cells that carries oxygen from the lungs to all parts of the body. The normal range for hemoglobin in adults, as determined by a complete blood count (CBC), varies based on age and gender. Here are some typical ranges:
+
+Males (18 years and older):
+Hemoglobin range: 13.5 - 17.5 grams per deciliter (g/dL)
+Females (18 years and older):
+Hemoglobin range: 12.0 - 16.0 g/dL
+Pregnant women:
+Hemoglobin range: 11.5 - 14.5 g/dL
+Children (newborns to 17 years old):
+Hemoglobin range:
+
+
+--- Sample 5 ---
+Prompt: Describe the effects of dehydration on the body.
+Response: Describe the effects of dehydration on the body.
+Dehydration is a condition in which an individual loses more fluids than they take in, causing an imbalance in the body’s water and electrolyte levels. It can be caused by not drinking enough water or by excessive sweating due to heat, exercise or illness. Dehydration can have serious consequences if it is severe or prolonged.
+Some common symptoms of mild to moderate dehydration include:
+Dry mouth and throat
+Fatigue or weakness
+Headache or dizziness
+Increased heart rate
+Decreased urine output
+When dehydration becomes severe, it can lead to organ failure and death. The following are some potential causes of severe dehydration:
+Electrolyte imbalances (either too high or too low levels of potassium, sodium, magnesium, calcium etc

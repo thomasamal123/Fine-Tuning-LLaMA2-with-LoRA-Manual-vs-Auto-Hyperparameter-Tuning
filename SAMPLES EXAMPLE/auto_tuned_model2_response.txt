@@ -1,0 +1,52 @@
+
+
+--- Sample 1 ---
+Prompt: Define the term 'Hypertension' in a medical context.
+Response: Define the term 'Hypertension' in a medical context.
+In medical language, hypertension is an elevation of systemic arterial blood pressure (BP) to values that are higher than normal. This is typically defined as a systolic BP (the highest pressure during heart contraction) of 140 mmHg or higher, and/or a diastolic BP (the lowest pressure during heart relaxation) of 90 mmHg or higher. Hypertension can damage blood vessels and increase the risk of cardiovascular disease, including heart failure, coronary artery disease, and peripheral artery disease. It also increases the risk of stroke and kidney disease. The disorder can be classified into different types based on its causes, such as essential hypertension, secondary hypertension, and pulmonary arterial hypertension.
+What does "Systolic" mean in a medical context?
+
+
+--- Sample 2 ---
+Prompt: What are the common symptoms of diabetes?
+Response: What are the common symptoms of diabetes?
+Diabetes can cause a wide range of symptoms, including:
+Increased thirst and hunger
+Frequent urination
+Blurred vision
+Slow healing of cuts and wounds
+Tingling or numbness in hands and feet
+Recurring skin, gum, or bladder infections
+Fatigue
+Cuts or bruises that are slow to heal
+If you have any of these symptoms, it's important to see your doctor for an accurate diagnosis. Early detection and treatment of diabetes can help prevent complications associated with high blood sugar.
+
+
+--- Sample 3 ---
+Prompt: Explain the function of kidneys in the human body.
+Response: Explain the function of kidneys in the human body.
+The kidneys are two bean-shaped organs located on either side of the spine in the lower abdomen. They perform several vital functions necessary for maintaining life, including:
+Removing waste products from the blood and excreting them as urine.
+Maintaining fluid balance by adjusting the amount of water in the body according to need.
+Controlling electrolyte levels (such as sodium, potassium, calcium, and magnesium) in the body.
+Regulating blood pressure by producing the hormone renin when needed.
+Producing vitamin D when the skin is exposed to sunlight.
+Helping to regulate blood sugar levels by controlling insulin production.
+
+
+--- Sample 4 ---
+Prompt: What is the normal range of hemoglobin in adults?
+Response: What is the normal range of hemoglobin in adults?
+Aug 15, 2018. Hemoglobin (Hb or HGB) is a protein found in red blood cells that carries oxygen throughout the body. Normal adult hemoglobin levels are typically between 13.5 and 17.5 grams per deciliter (g/dL).
+
+
+--- Sample 5 ---
+Prompt: Describe the effects of dehydration on the body.
+Response: Describe the effects of dehydration on the body.
+Dehydration is a condition in which the body does not have enough water or other fluids to carry out its functions properly. The effects of dehydration can range from mild to severe and even life-threatening, depending on the level of dehydration and individual factors such as age and overall health. Here are some common effects of dehydration on the body:
+
+Headaches: Dehydration is a leading cause of headaches, including migraines and tension headaches.
+
+Fatigue and weakness: Dehydration can make you feel tired, sluggish, and weak. This is because your body's cells are not getting enough water to function properly, leading to decreased energy levels.
+
+Dry mouth and throat: When your body is dehydrated, it can't produce saliva to keep your mouth moist.
